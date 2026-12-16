@@ -63,7 +63,7 @@ and may differ between the two spectra. The program divides wavenumbers by
   in eV are μL = βVg + sαVb and μR = βVg − s(1 − α)Vb. The same sign s multiplies
   the net left-contact electron flux when converting to current.
 - `ReadElectron: 0` sets both occupations to 1. For explicit occupations use
-- `ReadElectron: 1` with separate `N_i:` and `N_f:` entries of (0, 1) or (1, 2).
+  `ReadElectron: 1` with separate `N_i:` and `N_f:` entries of (0, 1) or (1, 2).
   Addition and removal rates carry factors 2 − N_i and N_f.
 - Both voltage axes use step (Max − Min) / Num and omit the final endpoint.
   Bounds default to 0 and 1 V. A single point samples Min.
