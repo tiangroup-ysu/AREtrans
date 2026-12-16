@@ -82,3 +82,9 @@ The four grouped files also have `-No-Gate.dat` versions with only the zero-gate
 curve. These files are empty if the grid excludes zero. Conductance uses adjacent
 current differences divided by the bias step and is reported at bias midpoints.
 
+## Online Application
+
+[![Launch AREtrans](https://img.shields.io/badge/Launch-AREtrans-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tiangroup-ysu.github.io/AREtrans/)
+
+Run AREtrans directly in your browser.
+No installation required.
