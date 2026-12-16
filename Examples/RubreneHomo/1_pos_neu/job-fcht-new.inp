@@ -1,0 +1,118 @@
+Input Files For Calculations Of Franck-Condon Factors.
+1. Name Of The Input Files:
+
+File 1: ../pos.fchk
+File 2: ../neu.fchk
+
+2. Method to Do the Calculation:
+
+!! Three Methods Can Be Used: 
+!! 1. Normal:    Normal calculation (default)
+!! 2. LCM:       Linear Coupling Model ( J=1, Freq_{g} .EQ. Freq_{e} )
+!! 3. G09 Type:  ( J=1, Freq_{g} .NE. Freq_{e} )
+!! 4. Prepare Input For Density Matrix Equations. (Within LCM Model.) 
+!! 5. Calculate FC for given K and Freq. (Within LCM Model.) 
+!! 6. RRS
+!! 7. Prepare Input For Density Matrix Equations at FC/FCHT level. (Within LCM Model.)
+!!    Read K and Freq as Mtype 5 does. Only 4 OPA. 
+!! 8. TD-Calculation, Normal calculation 
+!! 9. TD-Calculation, LCM
+!! 10. TD-Calculation, G09 Type 
+!! 11. TD-Calculation, Read J, K, F from external file as 5-7 does.
+!! 12. TD-Calculation, RRS???
+
+!! When Temperature .NE. 0, only LCM model is avaliable. Mtype must be set to
+!! one between 2, 4, 5, 7, or greater.
+!! In this case, 2 equals to 4, 5 equals to 7. This method cannot be used to
+!! generate DME inputs. Only for spectra calculations. 
+
+Method: 8
+Nmods: 10
+
+3. Approximation to Do the Calculation:
+
+!! 1: OPA (default)
+!! 2: TPA (Only for HT calculations.)
+
+Atype: 1
+
+4. FCHT type. 
+
+!! 1: FC (default) 
+!! 2: FCHT
+!!    HT calculation will need a file with ( dU/dQ_{a} )*( \hbar/Sqrt(2\omega_{a}) )
+
+FCHTtype: 1
+
+5. Temperature of the calculation (in K, default is 0.0 K).
+
+Temperature: 5.0000
+
+6. Broadening factor to be used (Lorentz broadening, unit cm^-1):
+
+Broadening Factor: 120.0 
+
+7. How many vibrational levels to consider (default 6).
+
+NEL: 6 
+
+8. How many low modes to consider.
+
+LowModes: 0
+
+9. Threshold to print the franck-condon factors. 
+
+Threshold: 1.0d-4
+
+10. Scale factor to the harmonic frequencies.
+
+ScaleFactor: 0.9614
+
+11. Excitation energy corresponding to the 0-0 transition.
+!! ReadEner = 0 (default), energy difference will be 
+!! calculated automatically.
+!! ReadEner = 1, energy difference will be set to the value 
+!! of EnerDiff (in cm^-1). 
+
+ReadEner: 1
+EnerDiff: 8065.5414
+
+12. Print FC related matrix.
+!! Freq, frequencies
+!! Dusc, ducshingsky rotation matrix
+!! Disp, displacement vector
+Freq: 1
+Dusc: 1
+Disp: 1
+
+13. Control Parameters in data reading process.
+!! 1. Read Data from external file.
+!! 2. Not Read. (Default)
+ReadFVec: 2
+ReadJVec: 2
+ReadKVec: 2
+ReadAVec: 2 
+ReadBVec: 2
+ReadCVec: 2
+ReadDVec: 2
+ReadEVec: 2
+
+14. Line broadening function.
+!! 1. Lorentzian function. 
+!! 2. Gaussian function.
+!! 3. Fermi function.
+
+ConvMethod: 4
+
+15. 2D- FC Matrix.
+!! 1. Only compute the 1-D Spectrum. (Default)
+!! 2. Compute the 2-D FC matrix
+
+FCMAT: 1
+
+End of Input Files For Calculations Of Franck-Condon Factors.
+
+
+!!!!
+Updated 2012-05-21.
+ 

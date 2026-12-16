@@ -1,0 +1,41 @@
+Begin of input file.
+
+1. Files containing the spectral profiles.
+   File_N_Np1:  shiftabsaa.dat 
+   File_Np1_N:  shiftemiee.dat 
+
+2. Setup of the potential drop.
+   (PotDrop=1: positive bias will lift up left electrode, this is the same with REtrans, as defined in ACS Nano 2008 2 1445.)
+   (PotDrop=2: positive bias will lift up right electrode, as defined in PRB 2002 65 045317.)
+   PotDrop: 2
+
+3. Electronic structure of the system.
+   3.1 Whether or not to read the electronic structure from the input. (0: do not read; 1: read.) 
+   ReadElectron: 0
+   3.2 Number of electrons in the considered level ( N_f - N_i = 1 ). 
+   N_i: 0
+   N_f: 1  
+   
+4. Parameters for the molecule-electrode couplings. 
+   Bare tunneling rate of the left  electrode (RLE, in eV):
+     RLE:     1e-6
+   Bare tunneling rate of the right electrode (RRE, in eV):
+     RRE:     1e-8
+   Coupling constant to the left electrode (ALPHA):
+     ALPHA:   0.1
+   Coupling constant to the gate electrodes (Beta):
+     BETA:    0.00
+
+5. Applied voltages. 
+   Range and step of bias voltages (in V)
+   VbMin:    -2
+   VbMax:     0
+   VbNum:   1000 
+   Range and step of gate voltages (in V)
+   VgMin:     0
+   VgMax:     0
+   VgNum:    1   
+
+End Of Input File.
+
+
