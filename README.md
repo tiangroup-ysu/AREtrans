@@ -85,7 +85,7 @@ current differences divided by the bias step and is reported at bias midpoints.
 ## Online Application
 
 
-[🚀 Launch AREtrans](https://tiangroup-ysu.github.io/AREtrans/)
+[🚀 Launch AREtrans](https://tiangroup-ysu.github.io/AREtrans/AREtrans.html)
 
 Run AREtrans directly in your browser.
 No installation required.
