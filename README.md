@@ -5,6 +5,13 @@ Bozong Yao and Guangjun Tian
 AREtrans computes steady-state current, differential conductance and charge-state
 probabilities for a weakly coupled molecular junction.
 
+## Online Application
+
+
+[🚀 Launch AREtrans](https://tiangroup-ysu.github.io/AREtrans/AREtrans.html)
+
+Run AREtrans directly in your browser.
+
 ## Running AREtrans on Ubuntu
 
 AREtrans can be built and run on Ubuntu Linux with GNU Fortran (`gfortran`).
@@ -82,10 +89,5 @@ The four grouped files also have `-No-Gate.dat` versions with only the zero-gate
 curve. These files are empty if the grid excludes zero. Conductance uses adjacent
 current differences divided by the bias step and is reported at bias midpoints.
 
-## Online Application
 
-
-[🚀 Launch AREtrans](https://tiangroup-ysu.github.io/AREtrans/AREtrans.html)
-
-Run AREtrans directly in your browser.
 No installation required.
