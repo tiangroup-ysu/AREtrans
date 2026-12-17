@@ -11,6 +11,7 @@ probabilities for a weakly coupled molecular junction.
 [🚀 Launch AREtrans](https://tiangroup-ysu.github.io/AREtrans/AREtrans.html)
 
 Run AREtrans directly in your browser.
+No installation required.
 
 ## Running AREtrans on Ubuntu
 
@@ -90,4 +91,4 @@ curve. These files are empty if the grid excludes zero. Conductance uses adjacen
 current differences divided by the bias step and is reported at bias midpoints.
 
 
-No installation required.
+
