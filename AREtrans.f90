@@ -1,7 +1,7 @@
 !===============================================================================
 ! AREtrans
-! Analytical Rate-Equation approach to electron TRANSport
-! in weakly coupled Molecular Junctions
+! Analytical Rate-Equation transport simulation under 
+! thermal equilibrium approximation
 !
 ! Authors:
 !     Guangjun Tian
