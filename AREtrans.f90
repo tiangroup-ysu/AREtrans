@@ -4,8 +4,8 @@
 ! thermal equilibrium approximation
 !
 ! Authors:
-!     Guangjun Tian
 !     Bozong Yao
+!     Guangjun Tian
 !
 ! Description:
 !     Calculation of steady-state current, differential conductance,
